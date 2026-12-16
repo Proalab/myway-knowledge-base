@@ -50,7 +50,7 @@ We don't offer phone support, demos or sales calls. Write to us in the app chat 
 
 ### Why does the app show the Premium offer?
 
-You can use routes with up to 15 stops for free. MyWay offers Premium when you choose the stop order for a longer route. [More](../what-is-myway-route-planner/how-much-does-myway-route-planner-cost.md)
+You can optimize routes with up to 15 stops for free, on 15 days a month. MyWay offers Premium when you choose the stop order for a longer route or after your 15 days this month. [More](../what-is-myway-route-planner/free-plan-limits.md)
 
 ### Does MyWay track my location in the background?
 

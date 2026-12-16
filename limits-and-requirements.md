@@ -21,6 +21,7 @@ description: All MyWay limits, numbers and requirements on one page
 | --- | --- |
 | Stops in a route with Premium | Car and Van: 200; Small Truck and Truck: 150; Bicycle and Pedestrian: 50. Completed and skipped stops count; start and end don't. [More](guides/understand-vehicle-settings.md#stop-limits) |
 | Stops you can optimize without Premium | 15 |
+| Days with optimization without Premium | 15 a month, new days on the 1st. [More](what-is-myway-route-planner/free-plan-limits.md) |
 | Number of routes | Unlimited |
 | Addresses in one [multi-line import](guides/import-from-file-and-multi-line-import.md#multiline-import) (**List**, "Multi Search" screen) | 30 lines at a time |
 | Import file | .XLSX or .CSV, up to 5 MB, first sheet only |

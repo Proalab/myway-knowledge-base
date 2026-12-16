@@ -86,7 +86,7 @@ Tap a version and then the button at the bottom: **Optimize Stop Order** (it als
 <figure><img src="../.gitbook/assets/how-to-use-optimize-route.png" alt="" width="188"><figcaption><p>Choose the stop order</p></figcaption></figure>
 
 {% hint style="info" %}
-Without a Premium subscription, you can use routes with up to 15 stops. For a longer route, you still see both versions, and MyWay offers Premium when you apply one. [How much does MyWay cost?](../what-is-myway-route-planner/how-much-does-myway-route-planner-cost.md)
+Without a Premium subscription, you can optimize routes with up to 15 stops, on 15 days a month. For a longer route, or after your 15 days, you still see both versions, and MyWay offers Premium when you apply one. [Free plan limits](../what-is-myway-route-planner/free-plan-limits.md)
 {% endhint %}
 
 {% hint style="warning" %}

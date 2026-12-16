@@ -16,7 +16,7 @@ How many stops fit in one route depends on your [vehicle type](guides/understand
 
 Completed and skipped stops count toward the limit; the start and end locations don't. You can create as many routes as you like.
 
-Without a Premium subscription, you can optimize routes with [up to 15 stops](what-is-myway-route-planner/how-much-does-myway-route-planner-cost.md).
+Without a Premium subscription, you can optimize routes with up to 15 stops, on 15 days a month. [Free plan limits](what-is-myway-route-planner/free-plan-limits.md)
 
 {% hint style="info" %}
 If your route has more stops than your vehicle allows, MyWay shows "Too many stops" when you build the route. Split the route into two, or choose another vehicle type.

@@ -8,9 +8,9 @@ description: Why do I have to pay for MyWay Route Planner?
 **Using MyWay on Android?** This page describes the iOS app version 3. See [Version 2 of this page](https://help.mywayroute.com/v2/what-is-myway-route-planner/how-much-does-myway-route-planner-cost).
 {% endhint %}
 
-You can optimize routes with up to 15 stops (locations/addresses) for free. If you need more, start a free trial of the full version of MyWay (Premium). With Premium, you can optimize routes with up to 200 stops, depending on your [vehicle type](../guides/understand-vehicle-settings.md#stop-limits).
+You can optimize routes with up to 15 stops (locations/addresses) for free, on 15 days a month ([how days are counted](free-plan-limits.md)). If you need more, start a free trial of the full version of MyWay (Premium). With Premium, you can optimize routes with up to 200 stops, depending on your [vehicle type](../guides/understand-vehicle-settings.md#stop-limits).
 
-MyWay offers Premium when you choose the stop order for a route with more than 15 stops. You can also open the offer any time: open the menu (☰, top right) and tap **Get Premium**. The free trial is available once per Apple ID.
+MyWay offers Premium when you choose the stop order for a route with more than 15 stops, or after you've used your 15 optimization days this month. You can also open the offer any time: open the menu (☰, top right) and tap **Get Premium**. The free trial is available once per Apple ID.
 
 #### Why do I have to pay?
 
