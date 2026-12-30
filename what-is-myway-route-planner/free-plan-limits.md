@@ -18,6 +18,8 @@ Without a Premium subscription, MyWay optimizes routes of up to 15 stops, on 15 
 
 ## How route building days are counted
 
+A route building day is a day when you build a route, with the optimized stop order or with your own. The app calls these days **optimization days**: it's the same limit.
+
 * A day counts when you tap the [optimize button](../guides/how-to-use-myway-route-planner.md#optimization-options-build-and-optimize-your-route) for the first time that day. It counts whether you then tap **Optimize Stop Order**, **Keep Stop Order** or close the result.
 * On that day, optimize as many routes and as many times as you like: it's still one day.
 * **Reoptimize Route** on a route in progress counts the same way.
@@ -30,10 +32,10 @@ Open the menu (☰, top right). Under **Free** you see your limits, for example:
 
 ```
 Up to 15 stops per route
-Route building days left: 9 of 15 · Resets on January 1
+Optimization days left: 9 of 15 · Resets on January 1
 ```
 
-The line turns orange when 1 or 2 days are left. On your last day it says "Today is your last route building day": you can still optimize until midnight. When the days run out, the line turns red.
+The line turns orange when 1 or 2 days are left. On your last day it says "Today is your last optimization day": you can still optimize until midnight. When the days run out, the line turns red.
 
 The line appears after your first optimization of the month. Before that, the menu shows no days.
 
