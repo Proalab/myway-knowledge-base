@@ -10,7 +10,7 @@ description: Why do I have to pay for MyWay Route Planner?
 
 You can optimize routes with up to 15 stops (locations/addresses) for free, on 15 days a month ([how days are counted](free-plan-limits.md)). If you need more, start a free trial of the full version of MyWay (Premium). With Premium, you can optimize routes with up to 200 stops, depending on your [vehicle type](../guides/understand-vehicle-settings.md#stop-limits).
 
-MyWay offers Premium when you choose the stop order for a route with more than 15 stops, or after you've used your 15 optimization days this month. You can also open the offer any time: open the menu (☰, top right) and tap **Get Premium**. The free trial is available once per Apple ID.
+MyWay offers Premium when you choose the stop order for a route with more than 15 stops, or after you've used your 15 route building days this month. You can also open the offer any time: open the menu (☰, top right) and tap **Get Premium**. The free trial is available once per Apple ID.
 
 #### Why do I have to pay?
 

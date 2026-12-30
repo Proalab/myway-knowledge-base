@@ -1,8 +1,8 @@
 ---
-description: What you can do without Premium, how optimization days are counted and where to see how many are left
+description: What you can do without Premium, how route building days are counted and where to see how many are left
 ---
 
-# Free plan limits: stops and optimization days
+# Free plan limits: stops and route building days
 
 {% hint style="info" %}
 **Using MyWay on Android?** This page describes the iOS app version 3. See [Version 2 of this knowledge base](https://help.mywayroute.com/v2/).
@@ -13,10 +13,10 @@ Without a Premium subscription, MyWay optimizes routes of up to 15 stops, on 15 
 | Free plan | Limit |
 | --- | --- |
 | Stops in a route you optimize | 15 |
-| Days with optimization | 15 a month |
+| Route building days | 15 a month |
 | Routes you create and save | Unlimited |
 
-## How optimization days are counted
+## How route building days are counted
 
 * A day counts when you tap the [optimize button](../guides/how-to-use-myway-route-planner.md#optimization-options-build-and-optimize-your-route) for the first time that day. It counts whether you then tap **Optimize Stop Order**, **Keep Stop Order** or close the result.
 * On that day, optimize as many routes and as many times as you like: it's still one day.
@@ -30,10 +30,10 @@ Open the menu (☰, top right). Under **Free** you see your limits, for example:
 
 ```
 Up to 15 stops per route
-Optimization days left: 9 of 15 · Resets on January 1
+Route building days left: 9 of 15 · Resets on January 1
 ```
 
-The line turns orange when 1 or 2 days are left. On your last day it says "Today is your last optimization day": you can still optimize until midnight. When the days run out, the line turns red.
+The line turns orange when 1 or 2 days are left. On your last day it says "Today is your last route building day": you can still optimize until midnight. When the days run out, the line turns red.
 
 The line appears after your first optimization of the month. Before that, the menu shows no days.
 
